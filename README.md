@@ -39,7 +39,6 @@ A travel discovery application currently being developed with **C# and ASP.NET C
 ## Other Projects & Learning
 
 - **RPG Quest API** — A FastAPI application for managing RPG quests, with a Vue.js frontend and PostgreSQL backend.
-- **Weekly Planner App** — A full-stack weekly planner using React, Vite, Node.js, Express, and SQLite, with optional Google Calendar integration.
 - **Personal Portfolio Website** — A simple portfolio built with HTML and JavaScript.
 - **Terraform Learning** — Hands-on practice with Infrastructure as Code and cloud resource provisioning.
 
