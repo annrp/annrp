@@ -6,7 +6,7 @@ I’m a software developer with 3+ years of professional experience building and
 
 My primary focus is **C#/.NET backend development**, including ASP.NET Core, REST APIs, and service integrations. I also have experience with JavaScript and Vue.js, and have worked with technologies such as PostgreSQL, Kafka, AWS, Docker, and Terraform.
 
-I enjoy understanding how systems work end to end, writing maintainable code, and continuously strengthening my engineering skills through hands-on projects.
+I enjoy understanding how systems work end to end, writing maintainable code, troubleshooting and continuously strengthening my engineering skills through hands-on projects.
 
 ---
 
@@ -16,9 +16,9 @@ I enjoy understanding how systems work end to end, writing maintainable code, an
 |---|---|
 | Languages | C#, JavaScript, Python |
 | Backend | .NET, ASP.NET Core, REST APIs, Microservices |
-| Frontend | Vue.js, React |
-| Databases & Messaging | PostgreSQL, SQL, SQLite, Kafka |
-| Cloud & Infrastructure | AWS, Docker, Terraform |
+| Frontend | Vue.js |
+| Databases & Messaging | PostgreSQL, SQL Server, Apache Kafka |
+| Cloud & Infrastructure | AWS(Lambda, S3, EC2, Secrets Manager), Docker, Terraform |
 | Development Practices & Tools | Git, CI/CD, NUnit, Moq, GitHub Copilot, Claude Code |
 
 ---
