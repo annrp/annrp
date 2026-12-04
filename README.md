@@ -1,72 +1,59 @@
-# 👋 Hi, I'm Ann Rachel Panicker
+# Hi, I'm Ann Rachel Panicker
 
-💻 Software Developer at Bell Media
+**Software Developer | C# / .NET | Backend Engineering**
 
-I build and maintain REST APIs that support internal applications at Bell Media. My work involves developing backend services, deploying containerized services, troubleshooting production issues, and ensuring system reliability in live environments.
+I’m a software developer with 3+ years of professional experience building and supporting backend services and REST APIs. At Bell Media, I worked on .NET-based services and microservices, production support, and cloud-oriented development workflows.
 
-I primarily work with **C#, JavaScript, and Vue.js**, and use **Docker, PostgreSQL, and AWS** as part of my daily development workflow. I enjoy building scalable backend systems and improving application performance and stability.
+My primary focus is **C#/.NET backend development**, including ASP.NET Core, REST APIs, and service integrations. I also have experience with JavaScript and Vue.js, and have worked with technologies such as PostgreSQL, Kafka, AWS, Docker, and Terraform.
 
----
-
-## 🛠 Tech Stack
-
-**Languages**
-C#, JavaScript
-
-**Frameworks & Libraries**
-.NET, Vue.js
-
-**Backend & APIs**
-REST API development, Microservices
-
-**Databases**
-PostgreSQL
-
-**Cloud & DevOps**
-Docker, AWS, Terraform
-
-**Tools**
-Git, CI/CD pipelines, CoPilot, Claude Code
+I enjoy understanding how systems work end to end, writing maintainable code, and continuously strengthening my engineering skills through hands-on projects.
 
 ---
 
-## 🚀 What I'm Currently Working On
+## Technical Skills
 
-* Building and maintaining REST APIs
-* Deploying and supporting backend services in production environments
-* Improving system reliability and troubleshooting production issues
-* Learning more about AWS services
-* Experimenting with AI coding agents - Cursor, Github Copilot, Claude Code
-
----
-
-## 📂 Projects
-
-Here are some things I’m working on and exploring:
-
-## RPG Quest API
-A REST API for managing RPG quests built with FastAPI, with a Vue.js frontend and PostgreSQL backend. This project focuses on API design, database modeling, and full-stack integration.
-
-## Personal Portfolio Website
-A basic personal portfolio built with HTML and JavaScript. I’m currently working on improving it and plan to rebuild it using a modern frontend framework.
-
-## Terraform learning plan
-A hands-on learning project to practice Infrastructure as Code and cloud resource provisioning with Terraform.  
-
-## Weekly Planner App
-A full-stack weekly planner app where users can manage weekly events. It is built with a React + Vite frontend, a Node.js + Express backend, and SQLite for data storage, with optional Google Calendar integration for sync and import
+| Area | Technologies |
+|---|---|
+| Languages | C#, JavaScript, Python |
+| Backend | .NET, ASP.NET Core, REST APIs, Microservices |
+| Frontend | Vue.js, React |
+| Databases & Messaging | PostgreSQL, SQL, SQLite, Kafka |
+| Cloud & Infrastructure | AWS, Docker, Terraform |
+| Development Practices & Tools | Git, CI/CD, NUnit, Moq, GitHub Copilot, Claude Code |
 
 ---
 
-## 🌱 Currently Learning
+## Featured Project
 
-* AWS cloud services and infrastructure
-* Python for backend development
-* Infrastructure as Code with Terraform
+### [WanderWise](https://github.com/annrp/WanderWise)
+A travel discovery application currently being developed with **C# and ASP.NET Core Web API**.
+
+- Building REST endpoints to manage travel destinations.
+- Applying controller-service-repository separation.
+- Using interfaces and dependency injection to reduce coupling.
+- Implementing request DTOs and validation.
+- Exploring testing, persistence, and deployment as the project evolves.
 
 ---
 
-## 📫 Connect With Me
+## Other Projects & Learning
 
-* LinkedIn: www.linkedin.com/in/annrpanicker
-  
+- **RPG Quest API** — A FastAPI application for managing RPG quests, with a Vue.js frontend and PostgreSQL backend.
+- **Weekly Planner App** — A full-stack weekly planner using React, Vite, Node.js, Express, and SQLite, with optional Google Calendar integration.
+- **Personal Portfolio Website** — A simple portfolio built with HTML and JavaScript.
+- **Terraform Learning** — Hands-on practice with Infrastructure as Code and cloud resource provisioning.
+
+---
+
+## Currently Learning
+
+- Deepening my knowledge of ASP.NET Core and modern .NET development.
+- Practising asynchronous programming, automated testing, and database integration.
+- Building familiarity with AWS services, Docker, and CI/CD.
+- Exploring AI-assisted development workflows and agentic tools.
+
+---
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/annrpanicker)
